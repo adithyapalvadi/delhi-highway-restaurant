@@ -1,0 +1,738 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Delhi Highway Restaurant | Authentic North Indian Flavours in Chennai</title>
+  <meta name="description" content="Delhi Highway is a premium pure vegetarian North Indian restaurant in Nungambakkam, Chennai. Enjoy royal ambience and authentic Delhi-style cuisine.">
+  <meta name="keywords" content="Delhi Highway, North Indian restaurant Chennai, vegetarian restaurant Nungambakkam, pure veg restaurant, paneer tikka, thali Chennai">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700&family=Playfair+Display:wght@400;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+  <!-- ============ NAVBAR ============ -->
+  <nav class="navbar" id="navbar">
+    <div class="container">
+      <a href="#" class="nav-logo">
+        <span class="logo-icon">🍛</span>
+        <div>
+          <!-- <h1>Delhi Highway</h1> -->
+          <h1>Restaurant</h1>
+        </div>
+      </a>
+      <div class="nav-links" id="navLinks">
+        <a href="#about">About</a>
+        <a href="#menu">Menu</a>
+        <a href="#popular">Specials</a>
+        <a href="#gallery">Gallery</a>
+        <a href="#reviews">Reviews</a>
+        <a href="#contact">Contact</a>
+        <a href="#reservation" class="nav-cta">Reserve Table</a>
+      </div>
+      <button class="hamburger" id="hamburger" aria-label="Toggle menu">
+        <span></span>
+        <span></span>
+        <span></span>
+      </button>
+    </div>
+  </nav>
+
+  <!-- Mobile Nav Overlay -->
+  <div class="mobile-nav-overlay" id="mobileNav">
+    <div class="mobile-nav-links">
+      <a href="#about" onclick="closeMobileNav()">About</a>
+      <a href="#menu" onclick="closeMobileNav()">Menu</a>
+      <a href="#popular" onclick="closeMobileNav()">Specials</a>
+      <a href="#gallery" onclick="closeMobileNav()">Gallery</a>
+      <a href="#reviews" onclick="closeMobileNav()">Reviews</a>
+      <a href="#contact" onclick="closeMobileNav()">Contact</a>
+      <a href="#reservation" onclick="closeMobileNav()">Reserve Table</a>
+    </div>
+  </div>
+
+  <!-- ============ HERO ============ -->
+  <section class="hero" id="hero">
+    <div class="hero-bg">
+      <img src="images/hero-bg.png" alt="Delhi Highway Restaurant ambience">
+    </div>
+    <div class="hero-content">
+      <div class="hero-badge">
+        <span class="stars">⭐</span>
+        <span>4.6 Rating  •  4000+ Reviews</span>
+      </div>
+      <h2>
+        Authentic North Indian
+        <span class="highlight">Flavours in Chennai</span>
+      </h2>
+      <p class="hero-tagline">Pure Vegetarian • Royal Ambience • Delhi-Style Cuisine</p>
+      <div class="hero-buttons">
+        <a href="#reservation" class="btn btn-primary">🍽️ Reserve Table</a>
+        <a href="#menu" class="btn btn-secondary">📋 Explore Menu</a>
+      </div>
+    </div>
+    <div class="hero-scroll">
+      <a href="#about">▼</a>
+    </div>
+  </section>
+
+  <!-- ============ ABOUT ============ -->
+  <section class="section about" id="about">
+    <div class="container">
+      <div class="about-grid">
+        <div class="about-image fade-in">
+          <img src="images/restaurant-interior.png" alt="Delhi Highway Restaurant Interior">
+        </div>
+        <div class="about-text fade-in">
+          <h2>Welcome to <span class="gold">Delhi Highway</span></h2>
+          <p>Delhi Highway is a premium pure vegetarian North Indian restaurant offering royal ambience and authentic Delhi-style cuisine in the heart of Chennai. Every dish is crafted with traditional recipes, fresh ingredients, and the warmth of North Indian hospitality.</p>
+          <div class="about-highlights">
+            <div class="highlight-card">
+              <div class="icon">👨‍👩‍👧‍👦</div>
+              <h4>Family-Friendly Dining</h4>
+            </div>
+            <div class="highlight-card">
+              <div class="icon">🏛️</div>
+              <h4>Rich Ambience</h4>
+            </div>
+            <div class="highlight-card">
+              <div class="icon">🍛</div>
+              <h4>Traditional Flavors</h4>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ MENU ============ -->
+  <section class="section menu" id="menu">
+    <div class="container">
+      <div class="section-header fade-in">
+        <h2>Our Menu</h2>
+        <p>Explore our carefully curated selection of authentic North Indian vegetarian delicacies</p>
+      </div>
+
+      <!-- Tabs -->
+      <div class="menu-tabs fade-in">
+        <button class="menu-tab active" data-category="soups">🍲 Soups</button>
+        <button class="menu-tab" data-category="paneer">🧀 Paneer Specials</button>
+        <button class="menu-tab" data-category="curries">🥘 Veg Curries</button>
+        <button class="menu-tab" data-category="dal">🫕 Dal & Curries</button>
+        <button class="menu-tab" data-category="starters">🔥 Starters & Tandoor</button>
+        <button class="menu-tab" data-category="beverages">🥤 Beverages</button>
+        <button class="menu-tab" data-category="desserts">🍮 Desserts</button>
+      </div>
+
+      <!-- Soups -->
+      <div class="menu-category active" data-category="soups">
+        <div class="menu-card fade-in">
+          <div class="menu-card-img">
+            <img src="images/tomato-soup.png" alt="Tomato Almond Soup">
+            <span class="veg-badge">🌱 Pure Veg</span>
+          </div>
+          <div class="menu-card-body">
+            <h4>Tomato Almond Soup</h4>
+            <span class="price">₹195</span>
+          </div>
+        </div>
+        <div class="menu-card fade-in">
+          <div class="menu-card-img">
+            <img src="images/tomato-soup.png" alt="Manchow Soup">
+            <span class="veg-badge">🌱 Pure Veg</span>
+          </div>
+          <div class="menu-card-body">
+            <h4>Manchow Soup</h4>
+            <span class="price">₹195</span>
+          </div>
+        </div>
+        <div class="menu-card fade-in">
+          <div class="menu-card-img">
+            <img src="images/tomato-soup.png" alt="Hot & Sour Soup">
+            <span class="veg-badge">🌱 Pure Veg</span>
+          </div>
+          <div class="menu-card-body">
+            <h4>Hot & Sour Soup</h4>
+            <span class="price">₹195</span>
+          </div>
+        </div>
+      </div>
+
+      <!-- Paneer Specials -->
+      <div class="menu-category" data-category="paneer">
+        <div class="menu-card fade-in">
+          <div class="menu-card-img">
+            <img src="images/paneer-tikka.png" alt="Paneer Tikka Masala">
+            <span class="veg-badge">🌱 Pure Veg</span>
+          </div>
+          <div class="menu-card-body">
+            <h4>Paneer Tikka Masala</h4>
+            <span class="price">₹399</span>
+          </div>
+        </div>
+        <div class="menu-card fade-in">
+          <div class="menu-card-img">
+            <img src="images/shahi-paneer.png" alt="Shahi Paneer">
+            <span class="veg-badge">🌱 Pure Veg</span>
+          </div>
+          <div class="menu-card-body">
+            <h4>Shahi Paneer</h4>
+            <span class="price">₹399</span>
+          </div>
+        </div>
+        <div class="menu-card fade-in">
+          <div class="menu-card-img">
+            <img src="images/shahi-paneer.png" alt="Paneer Lababdar">
+            <span class="veg-badge">🌱 Pure Veg</span>
+          </div>
+          <div class="menu-card-body">
+            <h4>Paneer Lababdar</h4>
+            <span class="price">₹399</span>
+          </div>
+        </div>
+        <div class="menu-card fade-in">
+          <div class="menu-card-img">
+            <img src="images/malai-kofta.png" alt="Malai Kofta">
+            <span class="veg-badge">🌱 Pure Veg</span>
+          </div>
+          <div class="menu-card-body">
+            <h4>Malai Kofta</h4>
+            <span class="price">₹399</span>
+          </div>
+        </div>
+      </div>
+
+      <!-- Veg Curries -->
+      <div class="menu-category" data-category="curries">
+        <div class="menu-card fade-in">
+          <div class="menu-card-img">
+            <img src="images/shahi-paneer.png" alt="Veg Karahi">
+            <span class="veg-badge">🌱 Pure Veg</span>
+          </div>
+          <div class="menu-card-body">
+            <h4>Veg Karahi</h4>
+            <span class="price">₹399</span>
+          </div>
+        </div>
+        <div class="menu-card fade-in">
+          <div class="menu-card-img">
+            <img src="images/malai-kofta.png" alt="Diwani Handi">
+            <span class="veg-badge">🌱 Pure Veg</span>
+          </div>
+          <div class="menu-card-body">
+            <h4>Diwani Handi</h4>
+            <span class="price">₹399</span>
+          </div>
+        </div>
+        <div class="menu-card fade-in">
+          <div class="menu-card-img">
+            <img src="images/palak-paneer.png" alt="Methi Matar Malai">
+            <span class="veg-badge">🌱 Pure Veg</span>
+          </div>
+          <div class="menu-card-body">
+            <h4>Methi Matar Malai</h4>
+            <span class="price">₹399</span>
+          </div>
+        </div>
+        <div class="menu-card fade-in">
+          <div class="menu-card-img">
+            <img src="images/dal-makhani.png" alt="Baingan Bharta">
+            <span class="veg-badge">🌱 Pure Veg</span>
+          </div>
+          <div class="menu-card-body">
+            <h4>Baingan Bharta</h4>
+            <span class="price">₹399</span>
+          </div>
+        </div>
+        <div class="menu-card fade-in">
+          <div class="menu-card-img">
+            <img src="images/shahi-paneer.png" alt="Khada Masala Chole">
+            <span class="veg-badge">🌱 Pure Veg</span>
+          </div>
+          <div class="menu-card-body">
+            <h4>Khada Masala Chole</h4>
+            <span class="price">₹349</span>
+          </div>
+        </div>
+      </div>
+
+      <!-- Dal & Curries -->
+      <div class="menu-category" data-category="dal">
+        <div class="menu-card fade-in">
+          <div class="menu-card-img">
+            <img src="images/dal-makhani.png" alt="Dal Delhi Highway">
+            <span class="veg-badge">🌱 Pure Veg</span>
+          </div>
+          <div class="menu-card-body">
+            <h4>Dal Delhi Highway</h4>
+            <span class="price">₹399</span>
+          </div>
+        </div>
+        <div class="menu-card fade-in">
+          <div class="menu-card-img">
+            <img src="images/dal-makhani.png" alt="Langarwali Dal">
+            <span class="veg-badge">🌱 Pure Veg</span>
+          </div>
+          <div class="menu-card-body">
+            <h4>Langarwali Dal</h4>
+            <span class="price">₹349</span>
+          </div>
+        </div>
+        <div class="menu-card fade-in">
+          <div class="menu-card-img">
+            <img src="images/shahi-paneer.png" alt="Punjabi Rajma">
+            <span class="veg-badge">🌱 Pure Veg</span>
+          </div>
+          <div class="menu-card-body">
+            <h4>Punjabi Rajma</h4>
+            <span class="price">₹349</span>
+          </div>
+        </div>
+      </div>
+
+      <!-- Starters & Tandoor -->
+      <div class="menu-category" data-category="starters">
+        <div class="menu-card fade-in">
+          <div class="menu-card-img">
+            <img src="images/paneer-tikka.png" alt="Paneer Tikka">
+            <span class="veg-badge">🌱 Pure Veg</span>
+          </div>
+          <div class="menu-card-body">
+            <h4>Paneer Tikka</h4>
+            <span class="price">₹399</span>
+          </div>
+        </div>
+        <div class="menu-card fade-in">
+          <div class="menu-card-img">
+            <img src="images/tandoori-platter.png" alt="Veg Seekh Kebab">
+            <span class="veg-badge">🌱 Pure Veg</span>
+          </div>
+          <div class="menu-card-body">
+            <h4>Veg Seekh Kebab</h4>
+            <span class="price">₹299</span>
+          </div>
+        </div>
+        <div class="menu-card fade-in">
+          <div class="menu-card-img">
+            <img src="images/tandoori-platter.png" alt="Tandoori Chaap Tikka">
+            <span class="veg-badge">🌱 Pure Veg</span>
+          </div>
+          <div class="menu-card-body">
+            <h4>Tandoori Chaap Tikka</h4>
+            <span class="price">₹349</span>
+          </div>
+        </div>
+      </div>
+
+      <!-- Beverages -->
+      <div class="menu-category" data-category="beverages">
+        <div class="menu-card fade-in">
+          <div class="menu-card-img">
+            <img src="images/virgin-mojito.png" alt="Fresh Lime Soda">
+            <span class="veg-badge">🌱 Pure Veg</span>
+          </div>
+          <div class="menu-card-body">
+            <h4>Fresh Lime Soda</h4>
+            <span class="price">₹129</span>
+          </div>
+        </div>
+        <div class="menu-card fade-in">
+          <div class="menu-card-img">
+            <img src="images/lassi.png" alt="Buttermilk">
+            <span class="veg-badge">🌱 Pure Veg</span>
+          </div>
+          <div class="menu-card-body">
+            <h4>Buttermilk</h4>
+            <span class="price">₹99</span>
+          </div>
+        </div>
+        <div class="menu-card fade-in">
+          <div class="menu-card-img">
+            <img src="images/virgin-mojito.png" alt="Virgin Mojito">
+            <span class="veg-badge">🌱 Pure Veg</span>
+          </div>
+          <div class="menu-card-body">
+            <h4>Virgin Mojito</h4>
+            <span class="price">₹225</span>
+          </div>
+        </div>
+        <div class="menu-card fade-in">
+          <div class="menu-card-img">
+            <img src="images/lassi.png" alt="Delhi Special Lassi">
+            <span class="veg-badge">🌱 Pure Veg</span>
+          </div>
+          <div class="menu-card-body">
+            <h4>Delhi Special Lassi</h4>
+            <span class="price">₹225</span>
+          </div>
+        </div>
+      </div>
+
+      <!-- Desserts -->
+      <div class="menu-category" data-category="desserts">
+        <div class="menu-card fade-in">
+          <div class="menu-card-img">
+            <img src="images/jalebi-rabdi.png" alt="Jalebi">
+            <span class="veg-badge">🌱 Pure Veg</span>
+          </div>
+          <div class="menu-card-body">
+            <h4>Jalebi</h4>
+            <span class="price">₹199</span>
+          </div>
+        </div>
+        <div class="menu-card fade-in">
+          <div class="menu-card-img">
+            <img src="images/jalebi-rabdi.png" alt="Kesar Firni">
+            <span class="veg-badge">🌱 Pure Veg</span>
+          </div>
+          <div class="menu-card-body">
+            <h4>Kesar Firni</h4>
+            <span class="price">₹199</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ POPULAR DISHES ============ -->
+  <section class="section popular" id="popular">
+    <div class="container">
+      <div class="section-header fade-in">
+        <h2>Chef's Specials</h2>
+        <p>Our most loved dishes that keep our guests coming back for more</p>
+      </div>
+      <div class="popular-grid">
+        <div class="popular-card fade-in">
+          <div class="popular-card-img">
+            <img src="images/paneer-tikka.png" alt="Paneer Tikka">
+            <span class="bestseller-badge">⭐ Best Seller</span>
+          </div>
+          <div class="popular-card-body">
+            <h4>Paneer Tikka</h4>
+            <p>Chargrilled cottage cheese with smoky spices</p>
+          </div>
+        </div>
+        <div class="popular-card fade-in">
+          <div class="popular-card-img">
+            <img src="images/palak-paneer.png" alt="Palak Paneer">
+            <span class="bestseller-badge">⭐ Best Seller</span>
+          </div>
+          <div class="popular-card-body">
+            <h4>Palak Paneer</h4>
+            <p>Creamy spinach with soft paneer cubes</p>
+          </div>
+        </div>
+        <div class="popular-card fade-in">
+          <div class="popular-card-img">
+            <img src="images/jalebi-rabdi.png" alt="Jalebi with Rabdi">
+            <span class="bestseller-badge">⭐ Best Seller</span>
+          </div>
+          <div class="popular-card-body">
+            <h4>Jalebi with Rabdi</h4>
+            <p>Crispy golden jalebi with rich saffron rabdi</p>
+          </div>
+        </div>
+        <div class="popular-card fade-in">
+          <div class="popular-card-img">
+            <img src="images/lassi.png" alt="Delhi Special Lassi">
+            <span class="bestseller-badge">⭐ Best Seller</span>
+          </div>
+          <div class="popular-card-body">
+            <h4>Delhi Special Lassi</h4>
+            <p>Thick creamy yogurt drink with saffron & nuts</p>
+          </div>
+        </div>
+        <div class="popular-card fade-in">
+          <div class="popular-card-img">
+            <img src="images/dahi-bhalla.png" alt="Dahi Bhalla Chaat">
+            <span class="bestseller-badge">⭐ Best Seller</span>
+          </div>
+          <div class="popular-card-body">
+            <h4>Dahi Bhalla Chaat</h4>
+            <p>Lentil dumplings in yogurt with tangy chutneys</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ GALLERY ============ -->
+  <section class="section gallery" id="gallery">
+    <div class="container">
+      <div class="section-header fade-in">
+        <h2>Gallery</h2>
+        <p>A glimpse into our food and ambience</p>
+      </div>
+      <div class="gallery-grid fade-in">
+        <div class="gallery-item tall">
+          <img src="images/paneer-tikka.png" alt="Paneer Tikka">
+        </div>
+        <div class="gallery-item">
+          <img src="images/restaurant-interior.png" alt="Restaurant Interior">
+        </div>
+        <div class="gallery-item">
+          <img src="images/shahi-paneer.png" alt="Shahi Paneer">
+        </div>
+        <div class="gallery-item tall">
+          <img src="images/lassi.png" alt="Lassi">
+        </div>
+        <div class="gallery-item">
+          <img src="images/thali.png" alt="North Indian Thali">
+        </div>
+        <div class="gallery-item wide">
+          <img src="images/hero-bg.png" alt="Food Spread">
+        </div>
+        <div class="gallery-item">
+          <img src="images/jalebi-rabdi.png" alt="Jalebi">
+        </div>
+        <div class="gallery-item">
+          <img src="images/dal-makhani.png" alt="Dal Makhani">
+        </div>
+        <div class="gallery-item">
+          <img src="images/tandoori-platter.png" alt="Tandoori Platter">
+        </div>
+        <div class="gallery-item">
+          <img src="images/dahi-bhalla.png" alt="Dahi Bhalla Chaat">
+        </div>
+        <div class="gallery-item">
+          <img src="images/malai-kofta.png" alt="Malai Kofta">
+        </div>
+        <div class="gallery-item">
+          <img src="images/restaurant-exterior.png" alt="Restaurant Exterior">
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ REVIEWS ============ -->
+  <section class="section reviews" id="reviews">
+    <div class="container">
+      <div class="section-header fade-in">
+        <h2>What Our Guests Say</h2>
+      </div>
+      <div class="reviews-top fade-in">
+        <div class="rating-big">4.6</div>
+        <div class="rating-stars">★★★★★</div>
+        <div class="rating-count">Based on 4,000+ reviews</div>
+      </div>
+      <div class="reviews-grid">
+        <div class="review-card fade-in">
+          <div class="stars">★★★★★</div>
+          <p>Excellent ambience and tasty food! The paneer tikka was absolutely divine, and the whole dining experience felt like being in Delhi. Will definitely come back with family.</p>
+          <div class="reviewer">
+            <div class="reviewer-avatar">RA</div>
+            <div class="reviewer-info">
+              <h5>Rajesh A.</h5>
+              <span>Google Review</span>
+            </div>
+          </div>
+        </div>
+        <div class="review-card fade-in">
+          <div class="stars">★★★★★</div>
+          <p>Best place for veg lovers in Chennai! The dal makhani and naan combo is to die for. The royal interior makes you feel like dining in a palace. Highly recommend!</p>
+          <div class="reviewer">
+            <div class="reviewer-avatar">PS</div>
+            <div class="reviewer-info">
+              <h5>Priya S.</h5>
+              <span>Zomato Review</span>
+            </div>
+          </div>
+        </div>
+        <div class="review-card fade-in">
+          <div class="stars">★★★★★</div>
+          <p>Great North Indian dishes with authentic flavors. The jalebi with rabdi was the perfect ending to a wonderful meal. Service was prompt and courteous throughout.</p>
+          <div class="reviewer">
+            <div class="reviewer-avatar">VK</div>
+            <div class="reviewer-info">
+              <h5>Vikram K.</h5>
+              <span>Swiggy Review</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ FEATURES ============ -->
+  <section class="features" id="features">
+    <div class="container">
+      <div class="features-grid">
+        <div class="feature-item fade-in">
+          <div class="icon">🌱</div>
+          <h4>100% Pure Veg</h4>
+          <p>Completely vegetarian kitchen</p>
+        </div>
+        <div class="feature-item fade-in">
+          <div class="icon">📶</div>
+          <h4>Free Wi-Fi</h4>
+          <p>High-speed internet access</p>
+        </div>
+        <div class="feature-item fade-in">
+          <div class="icon">👨‍👩‍👧‍👦</div>
+          <h4>Family Dining</h4>
+          <p>Perfect for family gatherings</p>
+        </div>
+        <div class="feature-item fade-in">
+          <div class="icon">🍽️</div>
+          <h4>All You Can Eat</h4>
+          <p>Unlimited thali options</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ RESERVATION ============ -->
+  <section class="section reservation" id="reservation">
+    <div class="container">
+      <div class="reservation-wrapper">
+        <div class="reservation-info fade-in">
+          <h2>Reserve Your <span class="gold">Table</span></h2>
+          <p>Book your dining experience at Delhi Highway. Whether it's a family dinner, a celebration, or a casual outing — we'll make it memorable.</p>
+          <div class="reservation-info-item">
+            <span class="icon">📍</span>
+            <span>Nungambakkam, Chennai, Tamil Nadu</span>
+          </div>
+          <div class="reservation-info-item">
+            <span class="icon">🕐</span>
+            <span>11:30 AM – 10:30 PM (All Days)</span>
+          </div>
+          <div class="reservation-info-item">
+            <span class="icon">📞</span>
+            <span>+91 9344671030</span>
+          </div>
+        </div>
+        <div class="reservation-form fade-in">
+          <form id="reservationForm">
+            <div class="form-group">
+              <label for="name">Full Name</label>
+              <input type="text" id="name" name="name" placeholder="Enter your name" required>
+            </div>
+            <div class="form-group">
+              <label for="phone">Phone Number</label>
+              <input type="tel" id="phone" name="phone" placeholder="+91 XXXXX XXXXX" required>
+            </div>
+            <div class="form-row">
+              <div class="form-group">
+                <label for="date">Date</label>
+                <input type="date" id="date" name="date" required>
+              </div>
+              <div class="form-group">
+                <label for="time">Time</label>
+                <input type="time" id="time" name="time" required>
+              </div>
+            </div>
+            <div class="form-group">
+              <label for="guests">Number of Guests</label>
+              <select id="guests" name="guests" required>
+                <option value="" disabled selected>Select guests</option>
+                <option value="1">1 Guest</option>
+                <option value="2">2 Guests</option>
+                <option value="3">3 Guests</option>
+                <option value="4">4 Guests</option>
+                <option value="5">5 Guests</option>
+                <option value="6">6 Guests</option>
+                <option value="7">7 Guests</option>
+                <option value="8">8+ Guests</option>
+              </select>
+            </div>
+            <button type="submit" class="btn btn-primary btn-book">🍽️ Book Now</button>
+          </form>
+          <div class="form-success" id="formSuccess">
+            <div class="check-icon">✅</div>
+            <h4>Reservation Confirmed!</h4>
+            <p>We've received your booking request. Our team will call you shortly to confirm.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ CONTACT ============ -->
+  <section class="section contact" id="contact">
+    <div class="container">
+      <div class="section-header fade-in">
+        <h2>Find Us</h2>
+        <p>Visit us for an unforgettable dining experience</p>
+      </div>
+      <div class="contact-grid">
+        <div class="contact-info-card fade-in">
+          <div class="contact-item">
+            <div class="icon">📍</div>
+            <div>
+              <h4>Address</h4>
+              <p>Delhi Highway Restaurant,<br>Nungambakkam, Chennai,<br>Tamil Nadu 600034</p>
+            </div>
+          </div>
+          <div class="contact-item">
+            <div class="icon">📞</div>
+            <div>
+              <h4>Phone</h4>
+              <p><a href="tel:+919344671030">+91 9344671030</a></p>
+            </div>
+          </div>
+          <div class="contact-item">
+            <div class="icon">🕐</div>
+            <div>
+              <h4>Opening Hours</h4>
+              <p>Monday – Sunday<br>11:30 AM – 10:30 PM</p>
+            </div>
+          </div>
+          <div class="contact-buttons">
+            <a href="tel:+919344671030" class="btn-call">📞 Call Now</a>
+            <a href="https://wa.me/919344671030" target="_blank" class="btn-whatsapp">💬 WhatsApp</a>
+          </div>
+        </div>
+        <div class="contact-map fade-in">
+          <iframe
+            src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3886.779!2d80.2397!3d13.0604!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3a5266d92f0c6c7b%3A0x4c1e6c7b0c4c7c7c!2sNungambakkam%2C%20Chennai%2C%20Tamil%20Nadu!5e0!3m2!1sen!2sin!4v1700000000000!5m2!1sen!2sin"
+            allowfullscreen
+            loading="lazy"
+            referrerpolicy="no-referrer-when-downgrade"
+            title="Delhi Highway Restaurant Location">
+          </iframe>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ FOOTER ============ -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <h3>🍛 Delhi Highway</h3>
+          <p>Bringing the authentic taste of North India to the heart of Chennai. Premium vegetarian dining with royal ambience since 2018.</p>
+        </div>
+        <div class="footer-links">
+          <h4>Quick Links</h4>
+          <a href="#about">About Us</a>
+          <a href="#menu">Our Menu</a>
+          <a href="#popular">Specials</a>
+          <a href="#gallery">Gallery</a>
+          <a href="#reviews">Reviews</a>
+          <a href="#reservation">Reserve Table</a>
+        </div>
+        <div class="footer-hours">
+          <h4>Hours</h4>
+          <p>Monday – Sunday</p>
+          <p class="time">11:30 AM – 10:30 PM</p>
+          <p style="margin-top: 12px;">📍 Nungambakkam, Chennai</p>
+          <p>📞 <a href="tel:+919344671030" style="color: var(--gold-light);">+91 9344671030</a></p>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <p>© 2026 Delhi Highway Restaurant, Chennai. All rights reserved.</p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Floating Book Now Button -->
+  <button class="floating-btn" id="floatingBtn" onclick="document.querySelector('#reservation').scrollIntoView({behavior:'smooth'})">
+    🍽️ Book Now
+  </button>
+
+  <script src="script.js"></script>
+</body>
+</html>
